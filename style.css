@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+.navbar{
+    height: 10vh;
+    background: color white;
+    position: relative;
+    padding: 15px;
+}
+/*Logo on the left*/
+.logo{
+    display: inline-block;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+/*navigation link container*/
+.nav-link{
+    position: absolute;
+    margin-left: 50%;
+    transform: translateX(-50%);
+
+
+}
+/* individual link styled with inline block*/
+.nav-link a{
+    display: inline-block;
+    color:black;
+    text-decoration: none;
+    margin: 0 15px;
+    
+}
+.username{
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #4dafff;
+}
+/*hero section*/
+.hero{
+    height: 90vh;
+    padding: 50px;
+}
+/*left side*/
+.left{
+    display: inline-block;
+    width: 45%;
+    vertical-align: middle;
+}
+
+.left h1{
+    font-size: 45px;
+}
+.left span{
+    color: rgb(0, 140, 255);
+}
+.left p{
+color: gray;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #4dafff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+/**right side*/
+.right{
+    display: inline-block;
+    width: 45%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+.right img{
+    width: 300px;
+    animation-name: shiftimg;
+    animation-duration: 2s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: circle;
+    animation-timing-function: linear;
+}
+
+@keyframes shiftimg{
+    0% ,100%{ 
+        transform: translate(0,0);
+    }
+    25%{
+         transform: translate(200px,0) /*x-axis*/
+         scaleX(1.15)
+         scaleY(0.8);
+    }
+    50%{
+        transform: translate(200px,200px) /*y-axis*/
+        scaleX(1.2)
+        scaleY(0.7);
+    }
+    75%{
+        transform: translate(0,200px); /*yand xaxis*/
+    }
+
+}
+    
+/*body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#111;
+}
+
+.orbit-container{
+  position:relative;
+  width:350px;
+  height:350px;
+}
+
+.right img{
+  width:90px;
+  position:absolute;
+  top:50%;
+  left:50%;
+
+  animation: orbit 5s linear infinite;
+}
+
+@keyframes orbit{
+
+  0%{
+    transform:
+      rotate(0deg)
+      translateX(140px)
+      rotate(0deg)
+      scale(1);
+  }
+
+  20%{
+    transform:
+      rotate(72deg)
+      translateX(140px)
+      rotate(-72deg)
+      scaleX(0.75)
+      scaleY(1.15);
+  }
+
+  25%{
+    transform:
+      rotate(90deg)
+      translateX(140px)
+      rotate(-90deg)
+      scaleX(0.7)
+      scaleY(1.2);
+  }
+
+  30%{
+    transform:
+      rotate(108deg)
+      translateX(140px)
+      rotate(-108deg)
+      scale(1);
+  }
+
+  50%{
+    transform:
+      rotate(180deg)
+      translateX(140px)
+      rotate(-180deg)
+      scale(1);
+  }
+
+  70%{
+    transform:
+      rotate(252deg)
+      translateX(140px)
+      rotate(-252deg)
+      scaleX(1.15)
+      scaleY(0.8);
+  }
+
+  75%{
+    transform:
+      rotate(270deg)
+      translateX(140px)
+      rotate(-270deg)
+      scaleX(1.2)
+      scaleY(0.7);
+  }
+
+  80%{
+    transform:
+      rotate(288deg)
+      translateX(140px)
+      rotate(-288deg)
+      scale(1);
+  }
+
+  100%{
+    transform:
+      rotate(360deg)
+      translateX(140px)
+      rotate(-360deg)
+      scale(1);
+  }
+}*/
